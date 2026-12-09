@@ -5,4 +5,14 @@
 //
 
 soong_namespace {
+    imports: [
+        "device/xiaomi/sm8250-common",
+    ],
+}
+
+runtime_resource_overlay {
+    name: "CLOCmiWebViewProviderOverlay",
+    product_specific: true,
+    manifest: "rro_overlays/CLOCmiWebViewProviderOverlay/AndroidManifest.xml",
+    resource_dirs: ["rro_overlays/CLOCmiWebViewProviderOverlay/res"],
 }

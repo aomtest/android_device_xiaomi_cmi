@@ -13,7 +13,11 @@ DEVICE_PATH := device/xiaomi/cmi
 TARGET_SCREEN_DENSITY := 440
 
 # Kernel
-TARGET_KERNEL_CONFIG += vendor/xiaomi/cmi.config
+KERNEL_FRAGMENT_CONFIG += vendor/xiaomi/cmi.config
+KERNEL_CLANG_VERSION := r547379
+
+# PowerShare: Xiaomi Mi 10 Pro reverse wireless charging sysfs node.
+TARGET_POWERSHARE_NODE := /sys/class/power_supply/wireless/reverse_chg_mode
 
 # OTA assert
 TARGET_OTA_ASSERT_DEVICE := cmi
